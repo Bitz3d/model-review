@@ -17,12 +17,14 @@ const models = [
   { id: 'rollercoaster-1' },
   { id: 'rollercoaster-2' },
   { id: 'rollercoaster-3' },
+  { id: 'over-900' },
 ];
 const catalog = createUiCatalog(models);
 
-test('explicit metadata groups only the four published IDs', () => {
-  assert.equal(catalog.families.length, 2);
-  assert.deepEqual(catalog.families.map((family) => family.id), ['rollercoaster', 'harabin']);
+test('explicit metadata groups only the published IDs', () => {
+  assert.equal(catalog.families.length, 3);
+  assert.deepEqual(catalog.families.map((family) => family.id), ['rollercoaster', 'harabin', 'over-900']);
+  assert.equal(modelForSelection(catalog, 'over-900', null).id, 'over-900');
   assert.equal(modelForSelection(catalog, 'rollercoaster', '3').id, 'rollercoaster-3');
   assert.equal(modelForSelection(catalog, 'harabin', null).id, 'harabin-wind-stream');
   assert.deepEqual(selectionForModelId(catalog, 'rollercoaster-2'), { familyId: 'rollercoaster', level: '2' });
