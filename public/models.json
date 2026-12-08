@@ -122,6 +122,30 @@
       },
       "version": "summit-web-v001-full-quality",
       "appearance": "Full-quality control requested for outside review; encoded appearance pending (0/3). Gzip transport only; publication performs no geometry or texture conversion. The finite RGB8 normal bake is not Native Cycles equality."
+    },
+    {
+      "id": "over-900",
+      "name": "Over 900",
+      "description": "Popiersie: gracz zgniatający skaner mocy z odczytem „900+”. Model pełnej jakości do oceny.",
+      "thumbnail": "previews/over-900-v001.png",
+      "triangles": 546358,
+      "modelScale": 1.8,
+      "transport": {
+        "encoding": "gzip-parts",
+        "parts": [
+          {
+            "url": "models/over-900-v001.glb.gz.part01",
+            "bytes": 39906235,
+            "sha256": "402cf98e98c111e110b5bf0f5a6b1d69f661559445ce258c4c51c6e8f4ebc1de"
+          }
+        ],
+        "compressedBytes": 39906235,
+        "gzipSha256": "402cf98e98c111e110b5bf0f5a6b1d69f661559445ce258c4c51c6e8f4ebc1de",
+        "decodedBytes": 49159800,
+        "decodedSha256": "7b3b8c3aa48c8fe40a546912c65de9f5c182652b510803701f957ab8badaf3c9"
+      },
+      "version": "over-900-web-v001-full-quality",
+      "appearance": "Accepted authoring look (2026-12-08); full-quality export, gzip transport only, no geometry or texture reduction. Plaque brass lightened for the web viewer (metallic 0.45). Encoded web look not yet reviewed."
     }
   ]
 }

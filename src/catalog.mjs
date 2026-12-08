@@ -1,4 +1,4 @@
-// Explicit UI grouping for the four authorized public entries.
+// Explicit UI grouping for the authorized public entries.
 // Additions must be listed here deliberately; model IDs are never inferred from suffixes.
 export const FAMILY_DEFINITIONS = Object.freeze([
   Object.freeze({
@@ -15,6 +15,13 @@ export const FAMILY_DEFINITIONS = Object.freeze([
     label: 'Harabin',
     entries: Object.freeze([
       Object.freeze({ modelId: 'harabin-wind-stream', level: null }),
+    ]),
+  }),
+  Object.freeze({
+    id: 'over-900',
+    label: 'Over 900',
+    entries: Object.freeze([
+      Object.freeze({ modelId: 'over-900', level: null }),
     ]),
   }),
 ]);
